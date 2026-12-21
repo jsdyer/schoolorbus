@@ -1,40 +1,149 @@
 <!doctype html>
-<html lang="en-CA" data-theme="forest">
+<html lang="en-CA" data-theme="harbour">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#132e45">
   <meta name="description" content="{{DESCRIPTION}}">
-  <title>{{TITLE}} · CoolCode</title>
+  <meta name="referrer" content="no-referrer">
+  <title>Halifax school cancellations, bus delays and early dismissal times · CoolCode</title>
+  <link rel="icon" href="./badge.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./app.mjs"></script>
   {{VISIT_COUNTER}}
 </head>
 <body data-tool-id="{{TOOL_ID}}">
-  <a class="skip" href="#main">Skip to content</a>
-  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions ↗</a></header>
-  <main id="main">
-    <h1>{{TITLE}}</h1>
-    <p class="intro">{{DESCRIPTION}}</p>
-    {{COMMITMENTS}}
-    <section aria-labelledby="example-title">
-      <h2 id="example-title">Remove duplicate lines</h2>
-      <p>Edit the city names or paste your own list, one item per line. The first copy of each line keeps its place.</p>
-      <p id="status" role="status" aria-live="polite">3 unique lines. 1 duplicate removed.</p>
-      <div class="panels">
-        <div><label for="input">Original lines</label><textarea id="input" rows="5" maxlength="100000" spellcheck="false" placeholder="Paste one item per line">Halifax
-Langley
-Halifax
-Vancouver</textarea></div>
-        <div><label for="output">Cleaned lines</label><textarea id="output" rows="5" readonly spellcheck="false">Halifax
-Langley
-Vancouver</textarea></div>
+<a class="skip" href="#main">Skip to school finder</a>
+<header>
+  <div class="wrap">
+    <nav class="mast"><a href="https://coolcode.ca/">← CoolCode</a><a href="#notices">HRCE notices</a><a href="#plan">Pickup times</a><a href="#weather">Weather</a><a href="#past">Past days</a></nav>
+    <div class="head">
+      <div><div class="tag">Halifax, Nova Scotia &nbsp; / &nbsp; HRCE</div>
+        <h1>{{TITLE}}</h1>
+        <p>{{DESCRIPTION}}</p>
+        {{COMMITMENTS}}
       </div>
-      <div class="actions"><button id="sample" type="button">Restore example</button><button id="clear" type="button">Clear</button><button id="copy" type="button" hidden>Copy result</button></div>
-      <noscript><p>This tool needs JavaScript to process your text. The source is available above.</p></noscript>
-    </section>
+      <div class="scene" role="img" aria-label="A yellow school bus follows the Halifax waterfront in snow."></div>
+    </div>
+  </div>
+</header>
+<main id="main" class="wrap" data-no-coolcode-discovery>
+  <div class="panel top">
+    <div class="row"><h2>Find your school</h2><span id="today" class="meta"></span></div>
+    <div class="find">
+      <div>
+        <label for="query">School, community or family</label>
+        <input type="search" id="query" placeholder="Try Bedford or Oxford" autocomplete="off" maxlength="100" disabled>
+      </div>
+      <div>
+        <label for="school">Choose a school</label>
+        <select id="school" disabled><option>Opening directory…</option></select>
+      </div>
+      <button id="save" class="ink" disabled>Save school</button>
+    </div>
+    <div id="results" class="small" role="status"></div>
+    <div id="examples" class="quick"></div>
+    <div id="detail" hidden>
+      <div class="row">
+        <div>
+          <h3 id="name"></h3>
+          <p id="place"></p>
+          <p id="family"></p>
+        </div>
+        <div class="links"><a id="profile">HRCE school page</a><a id="compass">Search School Compass</a></div>
+      </div>
+    </div>
+    <div id="saved" hidden></div>
+    <div class="today">
+      <span class="meta">School calendar</span>
+      <strong id="date-note"></strong>
+      <a href="#calendar">Other dates</a>
+    </div>
+    <p class="small">Calendar entries are separate from weather decisions. This independent guide covers Halifax Regional Centre for Education schools only.</p>
+  </div>
+  <noscript>Turn on JavaScript to search and check notices. The official links, decision times and archive below work without it.</noscript>
+  <section class="panel check" id="notices">
+    <div class="row">
+      <div><div class="tag">Regional weather decisions</div><h2>What has HRCE announced?</h2></div>
+      <button id="fetch" class="gold">Check HRCE now</button>
+    </div>
+    <p class="small">This reads <a href="https://www.hrce.ca/whats-new/school-cancellations">HRCE’s public announcement</a>. No school selection goes with the request. Check <a href="https://hrcetransportation.mybusplanner.ca/Alerts">BusPlanner alerts</a> separately for a specific run.</p>
+    <div role="status">
+      <div class="decisions">
+        <div><h3>School</h3><strong id="classes">Unverified</strong></div>
+        <div><h3>School buses</h3><strong id="buses">Unverified</strong></div>
+        <div><h3>Early dismissal</h3><strong id="early">Unverified</strong></div>
+      </div>
+      <p id="result-title">No current announcement verified</p>
+      <p id="notice-result">Use the check button or open the official sites. A quiet page cannot confirm normal operation.</p>
+      <blockquote id="excerpt" hidden></blockquote>
+      <p id="matches" hidden></p>
+      <p id="checked" class="small"></p>
+    </div>
+    <div class="links"><a href="https://www.hrce.ca/">HRCE home</a><a href="https://hrcetransportation.mybusplanner.ca/Alerts">School and bus alerts</a><a href="https://www.hrce.ca/families/cancellations/subscribe-notifications">Sign up for HRCE alerts</a></div>
+    <details><summary>What can the check verify?</summary>
+      <p>Only a short, unambiguous regional announcement dated today in Halifax can change these labels. A school-specific exception, conflicting text, an old entry, a missing date or a failed request leaves the decision unverified. Read the original notice and check your school’s messages. A check expires after ten minutes.</p>
+      <p>HRCE aims to announce changes near 6 am and weather-related early dismissals near 11 am, Atlantic time. A decision can come earlier or later. A power outage alone cannot tell you whether classes will continue.</p>
+      <p><a href="https://www.hrce.ca/families/cancellations">Operating guidelines and winter stops</a> · <a href="https://www.hrce.ca/families/student-transportation">HRCE Student Transportation</a></p>
+    </details>
+  </section>
+  <section class="split" id="plan">
+    <div class="panel">
+      <div class="tag">Practice a change</div>
+      <h2>When is pickup?</h2>
+      <p>Choose the situation in your notice. These examples never set the status above.</p>
+      <label for="scenario">If HRCE announces…</label>
+      <select id="scenario">
+        <option value="delay">Two-hour delayed opening</option>
+        <option value="early">Early dismissal</option>
+        <option value="buses">Schools open, my bus cancelled</option>
+        <option value="close">School closed</option>
+        <option value="winter">Winter stop in effect</option>
+      </select>
+      <div id="travels" hidden><label for="travel">Regular trip home</label>
+        <select id="travel"><option value="bus">By school bus</option><option value="walk">Without a school bus</option></select>
+      </div>
+      <div id="time-box"><label for="usual" id="time-label">Usual morning pickup</label><input id="usual" type="time" value="07:35"></div>
+      <div class="ticket" role="status"><div class="meta">Planning example</div><strong id="when"></strong><p id="advice"></p></div>
+      <a href="https://www.hrce.ca/families/cancellations">Read the HRCE guidance</a>
+    </div>
+    <div id="calendar" class="panel">
+      <div class="tag">2026–27 school year</div><h2>Is it a school day?</h2>
+      <p>Look up breaks and no-class dates. Check the grade for a school with several levels.</p>
+      <label for="date">Date in Halifax</label><input type="date" id="date">
+      <div class="quick"><button id="reset-date">Today</button><button id="next-date">Next break or day off</button></div>
+      <div class="ticket" role="status"><div class="meta" id="cal-day"></div><strong id="cal-note"></strong></div>
+      <div class="links"><a href="https://www.hrce.ca/families/calendars/list-significant-dates-2026-27">HRCE dates</a><a href="https://www.hrce.ca/families/calendars">Calendar downloads</a><a href="/holidayclock/">Holiday Clock</a></div>
+    </div>
+  </section>
+  <section class="panel weather" id="weather">
+    <div class="row">
+      <div><div class="tag">Environment and Climate Change Canada</div><h2>Weather for the trip</h2></div>
+      <div class="weather-controls">
+        <label for="station">Forecast place</label>
+        <select id="station"></select>
+        <button id="wx" class="ink">Get forecast</button>
+      </div>
+    </div>
+    <p class="small">This sends only a forecast place ID to Environment Canada. The next 7 am, 11 am and 3 pm forecasts are shown in Atlantic time when available. Weather cannot determine a cancellation.</p>
+    <div id="forecast" role="status"></div>
+    <div class="links"><a id="official-wx" href="https://weather.gc.ca/en/location/index.html?coords=44.65,-63.59">Weather and alerts</a><a id="wx-window" href="/weatherwindow/?place=ns-19">Open in Weather Window</a><a href="/halifaxnext/">Halifax Transit departures</a><a href="/warningreplay/">Replay past weather warnings</a></div>
+  </section>
+  <section class="panel past" id="past">
+    <div class="tag">From the archive &nbsp; / &nbsp; February 2, 2026</div>
+    <h2>Same storm, different mornings</h2>
+    <p>Bay View schools closed. Citadel High schools started two hours late. Check your school’s family against four winter mornings and see when a bus pickup changed.</p>
     <!-- common-use-links -->
-    <aside aria-label="Privacy"><strong>Stays on your device.</strong> The browser processes your text in this tab. Reloading clears it.</aside>
-  </main>
-  <footer>Part of <a href="https://coolcode.ca/">the CoolCode collection</a>. {{ISSUE_LINK}}</footer>
-</body>
-</html>
+    <a href="https://haligonia.ca/some-schools-open-some-closed-316409/" class="small">Published notice from HRCE via Haligonia</a>
+  </section>
+  <details class="panel" id="sources">
+    <summary>Coverage, privacy and sources</summary>
+    <p id="coverage"></p>
+    <p>Each listing links to an HRCE school profile. Separate campuses can share one entry in School Compass. This is not a catchment or eligibility check. Use <a href="https://www.hrce.ca/families/school-finder">HRCE’s school finder</a> for placement.</p>
+    <p><a href="https://www.hrce.ca/families/school-finder/all-schools/family">School families</a> · <a href="https://www.hrce.ca/families/school-finder/all-schools/area">Communities</a> · <a href="https://www.hrce.ca/families/school-finder/all-schools/type">School levels</a> · <a href="./schools.json">Directory data</a></p>
+    <p>Typing and pickup times stay in this tab. Save a school to keep its public listing ID on this browser. Remove it using “Forget”. Searches and chosen schools stay out of the page URL. Following a link to a school profile or School Compass opens that public school’s details or name search.</p>
+    <p>Official notices and BusPlanner take precedence. The weather display adapts <a href="https://open.canada.ca/data/dataset/1f864766-7f7f-4be7-8292-295065c65c78">ECCC City Page Weather</a> under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>. Data from HRCE and local reporting are separately credited. No endorsement is implied.</p>
+  </details>
+</main>
+<footer class="wrap"><span>By Jeffrey Dyer</span><a href="{{SOURCE_URL}}">Code and methods</a>{{ISSUE_LINK}}</footer>
+</body></html>

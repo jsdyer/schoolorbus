@@ -1,16 +1,29 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "schoolorbus",
+  "title": "School or Bus?",
+  "description": "Find your Halifax school family, check HRCE notices and see how a delay or early dismissal changes pickup times.",
+  "category": "places",
+  "tags": [
+    "Halifax",
+    "Nova Scotia",
+    "HRCE",
+    "school cancellations",
+    "school bus",
+    "snow day",
+    "delayed opening",
+    "early dismissal",
+    "winter stops",
+    "school calendar",
+    "Bedford",
+    "Dartmouth"
+  ],
+  "icon": "calendar-days",
+  "url": "/schoolorbus/",
+  "source": "https://github.com/jsdyer/schoolorbus",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "mixed",
+    "detail": "HRCE school listings, cancellation guidance and the 2026–27 calendar. Check regional announcements and Environment Canada forecasts on request."
   }
 }

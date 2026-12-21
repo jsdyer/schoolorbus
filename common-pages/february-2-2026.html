@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en-CA" data-theme="harbour">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#132e45">
+  <meta name="description" content="{{DESCRIPTION}}">
+  <meta name="referrer" content="no-referrer">
+  <title>{{TITLE}} · CoolCode</title>
+  <link rel="icon" href="../badge.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <script type="module" src="../archive.mjs"></script>
+  {{VISIT_COUNTER}}
+</head>
+<body data-tool-id="{{TOOL_ID}}">
+<a class="skip" href="#main">Skip to decisions</a>
+<header>
+  <div class="wrap">
+    <nav class="mast"><a href="../">← School or Bus?</a><a href="https://coolcode.ca/">CoolCode</a></nav>
+    <div class="head">
+      <div><div class="tag">Halifax &nbsp; / &nbsp; Winter 2025–26 archive</div>
+        <h1>One storm, two mornings</h1>
+        <p>{{DESCRIPTION}}</p>
+        {{COMMITMENTS}}
+      </div>
+      <div class="scene" role="img" aria-label="Snow falls over a school bus near Halifax Harbour."></div>
+    </div>
+  </div>
+</header>
+<main class="wrap" data-no-coolcode-discovery id="main">
+  <div class="panel top replay">
+    <div class="tag">Historical comparison only</div>
+    <h2>What changed for each family?</h2>
+    <p>Compare the reported decision with another winter morning. <a href="../#notices">Looking for today’s announcement?</a></p>
+    <label for="day">Past school day</label>
+    <select id="day" disabled><option>February 2, 2026</option></select>
+    <div class="split">
+      <div>
+        <label for="first">First school family</label><select id="first" disabled><option>Bay View</option></select>
+        <div class="ticket" role="status"><div class="meta" id="first-date">February 2, 2026</div><strong id="first-result">Closed for the day</strong><p id="first-reason">The notice included this family.</p></div>
+      </div>
+      <div>
+        <label for="second">Second school family</label><select id="second" disabled><option>Citadel High</option></select>
+        <div class="ticket" role="status"><div class="meta" id="second-date">February 2, 2026</div><strong id="second-result">Two hours late</strong><p id="second-reason">Morning bus pickups also shifted two hours. Lunch and dismissal stayed at their usual times.</p></div>
+      </div>
+    </div>
+    <div id="reason" aria-live="polite"><p>Exams moved to the next day across the region.</p></div>
+    <div class="links"><a id="story" href="https://haligonia.ca/some-schools-open-some-closed-316409/">Haligonia · February 2, 2026 · 6:07 am</a><a href="../#plan">Try the pickup calculator</a></div>
+    <p class="small">The times above are local report publication times. HRCE’s exact issue times are unverified. Each result describes that past notice only.</p>
+  </div>
+  <section class="panel">
+    <div class="tag">Read the record</div>
+    <h2>Which four families closed on February 2?</h2>
+    <p>The names in the notice differ slightly from today’s <a href="https://www.hrce.ca/families/school-finder/all-schools/family">HRCE directory</a>. These are family names, not just four individual schools. The remaining families were delayed.</p>
+    <dl class="mapping">
+      <dt>Bay View High</dt><dd>Bay View</dd>
+      <dt>Eastern Shore Consolidated</dt><dd>Eastern Shore</dd>
+      <dt>Marine Drive</dt><dd>Marine Drive Academy</dd>
+      <dt>Musquodoboit Rural High</dt><dd>Musquodoboit Rural</dd>
+    </dl>
+    <p class="small">Left column from the <a href="https://haligonia.ca/some-schools-open-some-closed-316409/">February 2 notice</a>. Right column from the directory checked December 21, 2026. A school can move between families over time.</p>
+    <h3>Four reports from one winter</h3>
+    <ul>
+      <li><a href="https://haligonia.ca/hrce-schools-closed-or-delayed-315083/">December 15, 2025</a> · The notice also named four families and listed individual schools. Eastern Shore appeared as Eastern Shore District High.</li>
+      <li><a href="https://halifax.citynews.ca/2026/01/19/hrce-cancels-classes-after-storm-hits-nova-scotia/">January 19, 2026</a> · All HRCE classes were cancelled.</li>
+      <li><a href="https://haligonia.ca/some-schools-open-some-closed-316409/">February 2, 2026</a> · Some families closed while others opened late.</li>
+      <li><a href="https://haligonia.ca/all-hrce-schools-dismissing-early-feb-23-2026-317011/">February 23, 2026</a> · Schools opened for a shortened day.</li>
+    </ul>
+    <p>The reports are selected examples, so they cannot estimate the likelihood of a closure. Always use a current announcement for travel decisions.</p>
+  </section>
+</main>
+<footer class="wrap"><span>By Jeffrey Dyer</span><a href="{{SOURCE_URL}}">Code and methods</a>{{ISSUE_LINK}}</footer>
+</body></html>

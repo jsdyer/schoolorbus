@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>School bus at dawn</title>
+<rect width="64" height="64" fill="#123048" rx="15"/>
+<path fill="#ffba36" d="M11 18Q11 9 19 9h26q8 0 8 9v32H11z"/>
+<path fill="#133149" d="M15 21h15v15H15zm19 0h15v15H34zM21 40h22v6H21z"/>
+<rect x="19" y="12" width="26" height="5" fill="#123048" rx="2"/>
+<path stroke="#ffba36" stroke-width="7" d="M17 48v8m30-8v8"/>
+<path stroke="#fffbed" stroke-width="6" stroke-linecap="round" d="M16 43h.1M48 43h.1"/>
+</svg>

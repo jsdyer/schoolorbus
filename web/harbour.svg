@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 236">
+<title>A yellow bus along Halifax Harbour in falling snow</title>
+<style>
+@media(prefers-reduced-motion:no-preference){
+  #flakes{animation:fall 4.8s linear}
+  @keyframes fall{from{transform:translateY(-48px)}to{transform:translateY(0)}}
+}
+</style>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#1c5066"/><stop offset="1" stop-color="#a2c6d9"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffdf83"/><stop offset="1" stop-color="#ff9d66"/></linearGradient>
+ <pattern id="snow" width="83" height="48" patternUnits="userSpaceOnUse"><g fill="#f5fcff"><circle cx="8" cy="19" r="1.4"/><circle cx="43" cy="38" r="2.2"/><circle cx="68" cy="8" r="1.6"/></g></pattern>
+ <pattern id="rail" width="40" height="36" patternUnits="userSpaceOnUse"><path d="M2 0v36" stroke="#42738a" stroke-width="4"/></pattern>
+</defs>
+<path fill="url(#sky)" d="M18 160Q43 41 144 32C235 28 259 77 348 35S521 11 538 159L522 191H31z"/>
+<circle cx="404" cy="88" r="51" fill="url(#sun)"/>
+<path fill="#447488" d="M25 146L63 111l31 7v-15h17v13h20V84h23v37h10V92h17v30l14-4V70h27v43h7V81h30v42h10V95h40v26l27-9 26 15 33-4 96-27 43 42v23H22z"/>
+<path fill="#1a435b" d="M17 148l42-15 132 8 133-8 61 12 73-13v-12l15-8 10 9v10l33-7 20 24-1 20H18z"/>
+<path fill="#a6dee6" d="M17 151h520l-1 25H17z"/>
+<path stroke="#ffdf9e" stroke-width="3" d="M392 153h43m-55 6h41m-26 6h52"/>
+<g fill="none" stroke="#154255">
+<path d="M30 120Q65 112 94 40Q245 165 400 40Q469 108 532 118" stroke-width="3.5"/>
+<path d="M94 36v131M400 36v131" stroke-width="8"/>
+<path d="M102 47v69m19-56v56m20-46v45m20-36v36m20-27v26m20-19v18m20-14v13m20-11v11m20-11v10m20-13v13m20-17v16m20-24v24m20-32v32m20-43v43m20-57v56m43-46v46m21-28v29m24-16v16m24-7v8" stroke-width="1.5"/>
+<path d="M32 119L531 108" stroke-width="7"/>
+<path d="M32 114L531 103" stroke="#bbd8e1" stroke-width="2"/>
+</g>
+<clipPath id="air"><path d="M26 107L73 19 497 3l38 120v43H25z"/></clipPath>
+<g clip-path="url(#air)"><path id="flakes" d="M20 0h520v216H20z" fill="url(#snow)"/></g>
+<path fill="#163249" d="M4 196h532v29H4z"/>
+<path fill="url(#rail)" d="M21 170h511v28H21z"/>
+<path stroke="#43728a" stroke-width="5" d="M13 170h524"/>
+<path stroke="#dbf0f2" stroke-width="5" d="M13 166h524"/>
+<path fill="#cfeae8" d="M15 196q25-11 40-4 31-24 52 4h287q46-21 68-4 24-14 45 2l27 4H14z"/>
+<g stroke="#122b40" stroke-width="3" stroke-linejoin="round">
+<path fill="#ffcf56" d="M105 194v-63q0-9 10-9h231q11 0 15 9l12 32 30 4q9 2 9 12v19H105z"/>
+<path d="M110 127q0-7 10-7h221q12 0 14 7z" fill="#fff4d9" stroke="none"/>
+<path fill="#f8ab25" stroke="none" d="M107 165h208v31H107z"/>
+<path fill="#20475a" d="M117 138h24v22h-24zm28 0h24v22h-24zm28 0h24v22h-24zm28 0h24v22h-24zm28 0h24v22h-24zm28 0h24v22h-24zm28 0h23v22h-23zm32 0h24v58h-24zm28 0h12l10 24h-22z"/>
+<path stroke="#58879a" stroke-width="4" d="M123 153l11-10m45 10l11-10m45 10l11-10m44 10l11-10"/>
+<path d="M106 166h204m-204 20h204m37 0h65m-83-47v57"/>
+<path fill="#132d40" d="M98 192h25v7H98zm291 0h29v7h-29z"/>
+<g fill="#183447"><circle cx="166" cy="195" r="18"/><circle cx="364" cy="195" r="18"/></g>
+<g fill="#a6c8d4"><circle cx="166" cy="195" r="9"/><circle cx="364" cy="195" r="9"/></g>
+<path stroke="#122d40" stroke-width="4" d="M199 176h73m-73 4h45"/>
+</g>
+<path stroke="#e35c40" stroke-width="6" stroke-linecap="round" d="M111 177h1m235-47h4"/>
+<path fill="#fff4c1" d="M404 174h6v8h-6z"/>
+<path fill="#fff4c1" opacity=".38" d="M413 174l90 11v10h-55l-35-13z"/>
+<path stroke="#a3d3e6" stroke-width="3" d="M21 215h61m99 2h46m89 0h64m103 0h47"/>
+<g stroke="#dbedf1" stroke-width="3" fill="none">
+ <path d="M481 110v96m12-77h-24v-19h24z"/>
+ <path d="M62 80v126M49 79h25"/>
+</g>
+<path fill="#ffdc75" d="M479 116h6v6h-6zM51 81h22l-6 9H57z"/>
+<path d="M69 24v14m-7-7h14m196-5v15m-7-8h14m204-2v14m-7-7h14M28 129v14m-7-7h14" stroke="#d0f1f3" stroke-width="2.6"/>
+</svg>

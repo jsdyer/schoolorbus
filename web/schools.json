@@ -1,0 +1,993 @@
+{
+  "checked": "2026-12-21",
+  "source": "https://www.hrce.ca/families/school-finder/all-schools",
+  "schools": [
+    {
+      "id": "aj-smeltzer-junior-high",
+      "name": "A.J. Smeltzer Junior High",
+      "family": "Sackville",
+      "community": "Lower Sackville",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "admiral-westphal-elementary",
+      "name": "Admiral Westphal Elementary",
+      "family": "Woodlawn",
+      "community": "Dartmouth",
+      "level": "Elementary"
+    },
+    {
+      "id": "alderney-elementary",
+      "name": "Alderney Elementary",
+      "family": "Woodlawn",
+      "community": "Dartmouth",
+      "level": "Elementary"
+    },
+    {
+      "id": "ash-lee-jefferson-elementary",
+      "name": "Ash Lee Jefferson Elementary",
+      "family": "Lockview",
+      "community": "Fall River",
+      "level": "Elementary"
+    },
+    {
+      "id": "astral-drive-elementary",
+      "name": "Astral Drive Elementary",
+      "family": "Auburn Drive",
+      "community": "Cole Harbour",
+      "level": "Elementary"
+    },
+    {
+      "id": "astral-drive-junior-high",
+      "name": "Astral Drive Junior High",
+      "family": "Auburn Drive",
+      "community": "Cole Harbour",
+      "level": "Junior High"
+    },
+    {
+      "id": "atlantic-memorial-terence-bay-elementary-atlantic-memorial",
+      "name": "Atlantic Memorial - Terence Bay Elementary (Atlantic Memorial)",
+      "family": "Bay View",
+      "community": "Shad Bay",
+      "level": "Elementary"
+    },
+    {
+      "id": "atlantic-memorial-terence-bay-elementary-terence-bay",
+      "name": "Atlantic Memorial - Terence Bay Elementary (Terence Bay)",
+      "family": "Bay View",
+      "community": "Terence Bay",
+      "level": "Elementary"
+    },
+    {
+      "id": "atlantic-view-elementary",
+      "name": "Atlantic View Elementary",
+      "family": "Cole Harbour District",
+      "community": "Lawrencetown",
+      "level": "Elementary"
+    },
+    {
+      "id": "auburn-drive-high",
+      "name": "Auburn Drive High",
+      "family": "Auburn Drive",
+      "community": "Cole Harbour",
+      "level": "Senior High"
+    },
+    {
+      "id": "basinview-drive-community-school",
+      "name": "Basinview Drive Community School",
+      "family": "Charles P. Allen",
+      "community": "Bedford",
+      "level": "Elementary"
+    },
+    {
+      "id": "bay-view-high",
+      "name": "Bay View High",
+      "family": "Bay View",
+      "community": "Upper Tantallon",
+      "level": "Senior High"
+    },
+    {
+      "id": "beaver-bank-kinsac-elementary",
+      "name": "Beaver Bank-Kinsac Elementary",
+      "family": "Lockview",
+      "community": "Beaver Bank",
+      "level": "Elementary"
+    },
+    {
+      "id": "beaver-bank-monarch-drive-elementary",
+      "name": "Beaver Bank-Monarch Drive Elementary",
+      "family": "Lockview",
+      "community": "Beaver Bank",
+      "level": "Elementary"
+    },
+    {
+      "id": "bedford-and-forsyth-education-centres-bedford-campus",
+      "name": "Bedford and Forsyth Education Centres (Bedford Campus)",
+      "family": "BFEC",
+      "community": "Bedford",
+      "level": "Senior High"
+    },
+    {
+      "id": "bedford-and-forsyth-education-centres-dartmouth-campus",
+      "name": "Bedford and Forsyth Education Centres (Dartmouth Campus)",
+      "family": "BFEC",
+      "community": "Dartmouth",
+      "level": "Senior High"
+    },
+    {
+      "id": "bedford-south-school",
+      "name": "Bedford South School",
+      "family": "Charles P. Allen",
+      "community": "Bedford",
+      "level": "Elementary"
+    },
+    {
+      "id": "beechville-lakeside-timberlea-jr-elementary",
+      "name": "Beechville Lakeside Timberlea Jr Elementary",
+      "family": "Bay View",
+      "community": "Timberlea",
+      "level": "Elementary"
+    },
+    {
+      "id": "beechville-lakeside-timberlea-sr-elementary",
+      "name": "Beechville Lakeside Timberlea Sr Elementary",
+      "family": "Bay View",
+      "community": "Timberlea",
+      "level": "Elementary"
+    },
+    {
+      "id": "bel-ayr-elementary",
+      "name": "Bel Ayr Elementary",
+      "family": "Woodlawn",
+      "community": "Dartmouth",
+      "level": "Elementary"
+    },
+    {
+      "id": "bell-park-academic-centre",
+      "name": "Bell Park Academic Centre",
+      "family": "Auburn Drive",
+      "community": "Lake Echo",
+      "level": "Elementary"
+    },
+    {
+      "id": "bicentennial-school",
+      "name": "Bicentennial School",
+      "family": "Dartmouth High",
+      "community": "Dartmouth",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "brookhouse-elementary",
+      "name": "Brookhouse Elementary",
+      "family": "Woodlawn",
+      "community": "Dartmouth",
+      "level": "Elementary"
+    },
+    {
+      "id": "brookside-junior-high",
+      "name": "Brookside Junior High",
+      "family": "Bay View",
+      "community": "Hatchet Lake",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "burton-ettinger-elementary",
+      "name": "Burton Ettinger Elementary",
+      "family": "Halifax West",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "caldwell-road-elementary",
+      "name": "Caldwell Road Elementary",
+      "family": "Auburn Drive",
+      "community": "Cole Harbour",
+      "level": "Elementary"
+    },
+    {
+      "id": "caledonia-junior-high",
+      "name": "Caledonia Junior High",
+      "family": "Woodlawn",
+      "community": "Dartmouth",
+      "level": "Junior High"
+    },
+    {
+      "id": "caudle-park-elementary",
+      "name": "Caudle Park Elementary",
+      "family": "Sackville",
+      "community": "Lower Sackville",
+      "level": "Elementary"
+    },
+    {
+      "id": "cavalier-drive-school",
+      "name": "Cavalier Drive School",
+      "family": "Sackville",
+      "community": "Lower Sackville",
+      "level": "Elementary"
+    },
+    {
+      "id": "central-spryfield-elementary",
+      "name": "Central Spryfield Elementary",
+      "family": "J.L. Ilsley",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "charles-p-allen-high",
+      "name": "Charles P. Allen High",
+      "family": "Charles P. Allen",
+      "community": "Bedford",
+      "level": "Senior High"
+    },
+    {
+      "id": "chebucto-heights-elementary",
+      "name": "Chebucto Heights Elementary",
+      "family": "J.L. Ilsley",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "citadel-high",
+      "name": "Citadel High",
+      "family": "Citadel High",
+      "community": "Halifax",
+      "level": "Senior High"
+    },
+    {
+      "id": "clayton-park-junior-high",
+      "name": "Clayton Park Junior High",
+      "family": "Halifax West",
+      "community": "Halifax",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "colby-village-elementary",
+      "name": "Colby Village Elementary",
+      "family": "Auburn Drive",
+      "community": "Cole Harbour",
+      "level": "Elementary"
+    },
+    {
+      "id": "cole-harbour-district-high",
+      "name": "Cole Harbour District High",
+      "family": "Cole Harbour District",
+      "community": "Cole Harbour",
+      "level": "Senior High"
+    },
+    {
+      "id": "colonel-john-stuart-elementary",
+      "name": "Colonel John Stuart Elementary",
+      "family": "Cole Harbour District",
+      "community": "Cole Harbour",
+      "level": "Elementary"
+    },
+    {
+      "id": "crichton-park-elementary",
+      "name": "Crichton Park Elementary",
+      "family": "Dartmouth High",
+      "community": "Dartmouth",
+      "level": "Elementary"
+    },
+    {
+      "id": "cunard-junior-high",
+      "name": "Cunard Junior High",
+      "family": "J.L. Ilsley",
+      "community": "Halifax",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "dartmouth-high",
+      "name": "Dartmouth High",
+      "family": "Dartmouth High",
+      "community": "Dartmouth",
+      "level": "Junior High - Senior High"
+    },
+    {
+      "id": "dartmouth-south-academy",
+      "name": "Dartmouth South Academy",
+      "family": "Dartmouth High",
+      "community": "Dartmouth",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "duc-danville-elementary",
+      "name": "Duc d'Anville Elementary",
+      "family": "Halifax West",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "dutch-settlement-elementary",
+      "name": "Dutch Settlement Elementary",
+      "family": "Musquodoboit Rural",
+      "community": "Dutch Settlement",
+      "level": "Elementary"
+    },
+    {
+      "id": "east-st-margarets-elementary",
+      "name": "East St. Margaret's Elementary",
+      "family": "Bay View",
+      "community": "Indian Harbour",
+      "level": "Elementary"
+    },
+    {
+      "id": "eastern-passage-education-centre",
+      "name": "Eastern Passage Education Centre",
+      "family": "Island View",
+      "community": "Eastern Passage",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "eastern-shore-consolidated-school",
+      "name": "Eastern Shore Consolidated School",
+      "family": "Eastern Shore",
+      "community": "Head of Chezzetcook",
+      "level": "Junior High"
+    },
+    {
+      "id": "elizabeth-sutherland-school",
+      "name": "Elizabeth Sutherland School",
+      "family": "J.L. Ilsley",
+      "community": "Halifax",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "ellenvale-junior-high",
+      "name": "Ellenvale Junior High",
+      "family": "Woodlawn",
+      "community": "Dartmouth",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "eric-graves-memorial-junior-high",
+      "name": "Eric Graves Memorial Junior High",
+      "family": "Woodlawn",
+      "community": "Dartmouth",
+      "level": "Junior High"
+    },
+    {
+      "id": "fairview-heights-elementary-annex-building",
+      "name": "Fairview Heights Elementary (Annex Building)",
+      "family": "Halifax West",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "fairview-heights-elementary-main-building",
+      "name": "Fairview Heights Elementary (Main Building)",
+      "family": "Halifax West",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "fairview-junior-high",
+      "name": "Fairview Junior High",
+      "family": "Halifax West",
+      "community": "Halifax",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "five-bridges-junior-high",
+      "name": "Five Bridges Junior High",
+      "family": "Bay View",
+      "community": "Hubley",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "george-bissett-elementary",
+      "name": "George Bissett Elementary",
+      "family": "Cole Harbour District",
+      "community": "Cole Harbour",
+      "level": "Elementary"
+    },
+    {
+      "id": "georges-p-vanier-junior-high",
+      "name": "Georges P. Vanier Junior High",
+      "family": "Lockview",
+      "community": "Fall River",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "gorsebrook-junior-high",
+      "name": "Gorsebrook Junior High",
+      "family": "Citadel High",
+      "community": "Halifax",
+      "level": "Junior High"
+    },
+    {
+      "id": "graham-creighton-junior-high",
+      "name": "Graham Creighton Junior High",
+      "family": "Auburn Drive",
+      "community": "Cherry Brook",
+      "level": "Junior High"
+    },
+    {
+      "id": "grosvenor-wentworth-park-elementary",
+      "name": "Grosvenor-Wentworth Park Elementary",
+      "family": "Halifax West",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "halifax-central-junior-high",
+      "name": "Halifax Central Junior High",
+      "family": "Citadel High",
+      "community": "Halifax",
+      "level": "Junior High"
+    },
+    {
+      "id": "halifax-west-high",
+      "name": "Halifax West High",
+      "family": "Halifax West",
+      "community": "Halifax",
+      "level": "Junior High - Senior High"
+    },
+    {
+      "id": "hammonds-plains-consolidated-elementary",
+      "name": "Hammonds Plains Consolidated Elementary",
+      "family": "West Bedford",
+      "community": "Hammonds Plains",
+      "level": "Elementary"
+    },
+    {
+      "id": "harbour-view-elementary",
+      "name": "Harbour View Elementary",
+      "family": "Dartmouth High",
+      "community": "Dartmouth",
+      "level": "Elementary"
+    },
+    {
+      "id": "harold-t-barrett-junior-high",
+      "name": "Harold T. Barrett Junior High",
+      "family": "Lockview",
+      "community": "Beaver Bank",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "harrietsfield-elementary",
+      "name": "Harrietsfield Elementary",
+      "family": "J.L. Ilsley",
+      "community": "Harrietsfield",
+      "level": "Elementary"
+    },
+    {
+      "id": "harry-r-hamilton-elementary",
+      "name": "Harry R. Hamilton Elementary",
+      "family": "Millwood",
+      "community": "Middle Sackville",
+      "level": "Elementary"
+    },
+    {
+      "id": "hawthorn-elementary",
+      "name": "Hawthorn Elementary",
+      "family": "Dartmouth High",
+      "community": "Dartmouth",
+      "level": "Elementary"
+    },
+    {
+      "id": "herring-cove-junior-high",
+      "name": "Herring Cove Junior High",
+      "family": "J.L. Ilsley",
+      "community": "Herring Cove",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "highland-park-junior-high",
+      "name": "Highland Park Junior High",
+      "family": "Citadel High",
+      "community": "Halifax",
+      "level": "Junior High"
+    },
+    {
+      "id": "hillside-park-elementary",
+      "name": "Hillside Park Elementary",
+      "family": "Sackville",
+      "community": "Lower Sackville",
+      "level": "Elementary"
+    },
+    {
+      "id": "holland-road-elementary",
+      "name": "Holland Road Elementary",
+      "family": "Lockview",
+      "community": "Fletchers Lake",
+      "level": "Elementary"
+    },
+    {
+      "id": "horizon-elementary-school",
+      "name": "Horizon Elementary School",
+      "family": "Island View",
+      "community": "Eastern Passage",
+      "level": "Elementary"
+    },
+    {
+      "id": "humber-park-elementary",
+      "name": "Humber Park Elementary",
+      "family": "Auburn Drive",
+      "community": "Lake Loon",
+      "level": "Elementary"
+    },
+    {
+      "id": "ian-forsyth-elementary",
+      "name": "Ian Forsyth Elementary",
+      "family": "Woodlawn",
+      "community": "Dartmouth",
+      "level": "Elementary"
+    },
+    {
+      "id": "inglis-street-elementary",
+      "name": "Inglis Street Elementary",
+      "family": "Citadel High",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "island-view-high",
+      "name": "Island View High",
+      "family": "Island View",
+      "community": "Eastern Passage",
+      "level": "Junior High - Senior High"
+    },
+    {
+      "id": "jl-ilsley-high",
+      "name": "J.L. Ilsley High",
+      "family": "J.L. Ilsley",
+      "community": "Halifax",
+      "level": "Junior High - Senior High"
+    },
+    {
+      "id": "john-macneil-elementary",
+      "name": "John MacNeil Elementary",
+      "family": "Dartmouth High",
+      "community": "Dartmouth",
+      "level": "Elementary"
+    },
+    {
+      "id": "john-martin-junior-high",
+      "name": "John Martin Junior High",
+      "family": "Dartmouth High",
+      "community": "Dartmouth",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "john-w-macleod-fleming-tower-elem-fleming-tower",
+      "name": "John W. MacLeod - Fleming Tower Elem. (Fleming Tower)",
+      "family": "J.L. Ilsley",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "john-w-macleod-fleming-tower-elem-john-w-macleod",
+      "name": "John W. MacLeod - Fleming Tower Elem. (John W. MacLeod)",
+      "family": "J.L. Ilsley",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "joseph-giles-elementary",
+      "name": "Joseph Giles Elementary",
+      "family": "Auburn Drive",
+      "community": "Cole Harbour",
+      "level": "Elementary"
+    },
+    {
+      "id": "joseph-howe-elementary",
+      "name": "Joseph Howe Elementary",
+      "family": "Citadel High",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "kingswood-elementary",
+      "name": "Kingswood Elementary",
+      "family": "West Bedford",
+      "community": "Hammonds Plains",
+      "level": "Elementary"
+    },
+    {
+      "id": "lemarchant-st-thomas-elementary",
+      "name": "LeMarchant-St. Thomas Elementary",
+      "family": "Citadel High",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "leslie-thomas-junior-high",
+      "name": "Leslie Thomas Junior High",
+      "family": "Sackville",
+      "community": "Lower Sackville",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "lockview-high",
+      "name": "Lockview High",
+      "family": "Lockview",
+      "community": "Fall River",
+      "level": "Junior High - Senior High"
+    },
+    {
+      "id": "madeline-symonds-middle-school",
+      "name": "Madeline Symonds Middle School",
+      "family": "West Bedford",
+      "community": "Hammonds Plains",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "marine-drive-academy",
+      "name": "Marine Drive Academy",
+      "family": "Marine Drive Academy",
+      "community": "Sheet Harbour",
+      "level": "Elementary - Junior/Senior High"
+    },
+    {
+      "id": "michael-wallace-elementary",
+      "name": "Michael Wallace Elementary",
+      "family": "Woodlawn",
+      "community": "Dartmouth",
+      "level": "Elementary"
+    },
+    {
+      "id": "millwood-elementary",
+      "name": "Millwood Elementary",
+      "family": "Millwood",
+      "community": "Middle Sackville",
+      "level": "Elementary"
+    },
+    {
+      "id": "millwood-high",
+      "name": "Millwood High",
+      "family": "Millwood",
+      "community": "Middle Sackville",
+      "level": "Junior High - Senior High"
+    },
+    {
+      "id": "mount-edward-elementary",
+      "name": "Mount Edward Elementary",
+      "family": "Woodlawn",
+      "community": "Dartmouth",
+      "level": "Elementary"
+    },
+    {
+      "id": "musquodoboit-rural-high",
+      "name": "Musquodoboit Rural High",
+      "family": "Musquodoboit Rural",
+      "community": "Middle Musquodoboit",
+      "level": "Junior High - Senior High"
+    },
+    {
+      "id": "musquodoboit-valley-education-centre",
+      "name": "Musquodoboit Valley Education Centre",
+      "family": "Musquodoboit Rural",
+      "community": "Middle Musquodoboit",
+      "level": "Elementary"
+    },
+    {
+      "id": "nelson-whynder-elementary",
+      "name": "Nelson Whynder Elementary",
+      "family": "Cole Harbour District",
+      "community": "North Preston",
+      "level": "Elementary"
+    },
+    {
+      "id": "oconnell-drive-elementary",
+      "name": "O'Connell Drive Elementary",
+      "family": "Eastern Shore",
+      "community": "Porters Lake",
+      "level": "Elementary"
+    },
+    {
+      "id": "ocean-view-elementary",
+      "name": "Ocean View Elementary",
+      "family": "Island View",
+      "community": "Eastern Passage",
+      "level": "Elementary"
+    },
+    {
+      "id": "oldfield-consolidated-elementary",
+      "name": "Oldfield Consolidated Elementary",
+      "family": "Lockview",
+      "community": "Enfield",
+      "level": "Elementary"
+    },
+    {
+      "id": "oxford-school",
+      "name": "Oxford School",
+      "family": "Citadel High",
+      "community": "Halifax",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "oyster-pond-academy",
+      "name": "Oyster Pond Academy",
+      "family": "Eastern Shore",
+      "community": "Oyster Pond",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "park-west-school",
+      "name": "Park West School",
+      "family": "Halifax West",
+      "community": "Halifax",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "porters-lake-elementary",
+      "name": "Porters Lake Elementary",
+      "family": "Eastern Shore",
+      "community": "Porters Lake",
+      "level": "Elementary"
+    },
+    {
+      "id": "portland-estates-elementary",
+      "name": "Portland Estates Elementary",
+      "family": "Woodlawn",
+      "community": "Dartmouth",
+      "level": "Elementary"
+    },
+    {
+      "id": "prospect-road-elementary",
+      "name": "Prospect Road Elementary",
+      "family": "Bay View",
+      "community": "Hatchet Lake",
+      "level": "Elementary"
+    },
+    {
+      "id": "ridgecliff-middle-school",
+      "name": "Ridgecliff Middle School",
+      "family": "Bay View",
+      "community": "Beechville",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "robert-kemp-turner-elementary",
+      "name": "Robert Kemp Turner Elementary",
+      "family": "Cole Harbour District",
+      "community": "Cole Harbour",
+      "level": "Elementary"
+    },
+    {
+      "id": "rockingham-elementary",
+      "name": "Rockingham Elementary",
+      "family": "Halifax West",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "rockingstone-heights-school",
+      "name": "Rockingstone Heights School",
+      "family": "J.L. Ilsley",
+      "community": "Halifax",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "rocky-lake-elementary",
+      "name": "Rocky Lake Elementary",
+      "family": "Charles P. Allen",
+      "community": "Bedford",
+      "level": "Elementary"
+    },
+    {
+      "id": "rocky-lake-junior-high",
+      "name": "Rocky Lake Junior High",
+      "family": "Charles P. Allen",
+      "community": "Bedford",
+      "level": "Junior High"
+    },
+    {
+      "id": "ross-road-school",
+      "name": "Ross Road School",
+      "family": "Cole Harbour District",
+      "community": "Westphal",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "sackville-heights-elementary",
+      "name": "Sackville Heights Elementary",
+      "family": "Millwood",
+      "community": "Middle Sackville",
+      "level": "Elementary"
+    },
+    {
+      "id": "sackville-heights-junior-high",
+      "name": "Sackville Heights Junior High",
+      "family": "Millwood",
+      "community": "Lower Sackville",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "sackville-high",
+      "name": "Sackville High",
+      "family": "Sackville",
+      "community": "Lower Sackville",
+      "level": "Junior High - Senior High"
+    },
+    {
+      "id": "saint-marys-elementary",
+      "name": "Saint Mary's Elementary",
+      "family": "Citadel High",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "sambro-elementary",
+      "name": "Sambro Elementary",
+      "family": "J.L. Ilsley",
+      "community": "Sambro",
+      "level": "Elementary"
+    },
+    {
+      "id": "seaside-elementary",
+      "name": "Seaside Elementary",
+      "family": "Island View",
+      "community": "Eastern Passage",
+      "level": "Elementary"
+    },
+    {
+      "id": "shannon-park-elementary",
+      "name": "Shannon Park Elementary",
+      "family": "Dartmouth High",
+      "community": "Dartmouth",
+      "level": "Elementary"
+    },
+    {
+      "id": "shatford-memorial-elementary",
+      "name": "Shatford Memorial Elementary",
+      "family": "Bay View",
+      "community": "Hubbards",
+      "level": "Elementary"
+    },
+    {
+      "id": "sir-charles-tupper-elementary",
+      "name": "Sir Charles Tupper Elementary",
+      "family": "Citadel High",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "sir-robert-borden-junior-high",
+      "name": "Sir Robert Borden Junior High",
+      "family": "Cole Harbour District",
+      "community": "Cole Harbour",
+      "level": "Junior High"
+    },
+    {
+      "id": "smokey-drive-elementary",
+      "name": "Smokey Drive Elementary",
+      "family": "Sackville",
+      "community": "Lower Sackville",
+      "level": "Elementary"
+    },
+    {
+      "id": "south-woodside-elementary",
+      "name": "South Woodside Elementary",
+      "family": "Dartmouth High",
+      "community": "Dartmouth",
+      "level": "Elementary"
+    },
+    {
+      "id": "springvale-elementary",
+      "name": "Springvale Elementary",
+      "family": "Citadel High",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "st-agnes-junior-high",
+      "name": "St. Agnes Junior High",
+      "family": "Citadel High",
+      "community": "Halifax",
+      "level": "Junior High"
+    },
+    {
+      "id": "st-catherines-elementary",
+      "name": "St. Catherine's Elementary",
+      "family": "Citadel High",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "st-josephs-alexander-mckay-elementary",
+      "name": "St. Joseph's-Alexander McKay Elementary",
+      "family": "Citadel High",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "st-margarets-bay-elementary",
+      "name": "St. Margaret's Bay Elementary",
+      "family": "Bay View",
+      "community": "Head of St Margarets Bay",
+      "level": "Elementary"
+    },
+    {
+      "id": "st-stephens-elementary",
+      "name": "St. Stephen's Elementary",
+      "family": "Citadel High",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "sunnyside-elementary-eaglewood-drive",
+      "name": "Sunnyside Elementary (Eaglewood Drive)",
+      "family": "Charles P. Allen",
+      "community": "Bedford",
+      "level": "Elementary"
+    },
+    {
+      "id": "sunnyside-elementary-fort-sackville",
+      "name": "Sunnyside Elementary (Fort Sackville)",
+      "family": "Charles P. Allen",
+      "community": "Bedford",
+      "level": "Elementary"
+    },
+    {
+      "id": "sycamore-lane-elementary",
+      "name": "Sycamore Lane Elementary",
+      "family": "Sackville",
+      "community": "Lower Sackville",
+      "level": "Elementary"
+    },
+    {
+      "id": "tantallon-jr-elementary",
+      "name": "Tantallon Jr Elementary",
+      "family": "Bay View",
+      "community": "Upper Tantallon",
+      "level": "Elementary"
+    },
+    {
+      "id": "tantallon-sr-elementary",
+      "name": "Tantallon Sr Elementary",
+      "family": "Bay View",
+      "community": "Upper Tantallon",
+      "level": "Elementary"
+    },
+    {
+      "id": "upper-musquodoboit-consolidated-elementary",
+      "name": "Upper Musquodoboit Consolidated Elementary",
+      "family": "Musquodoboit Rural",
+      "community": "Upper Musquodoboit",
+      "level": "Elementary"
+    },
+    {
+      "id": "waverley-memorial",
+      "name": "Waverley Memorial",
+      "family": "Lockview",
+      "community": "Waverley",
+      "level": "Elementary"
+    },
+    {
+      "id": "west-bedford-high",
+      "name": "West Bedford High",
+      "family": "West Bedford",
+      "community": "Bedford",
+      "level": "Junior High - Senior High"
+    },
+    {
+      "id": "west-bedford-school",
+      "name": "West Bedford School",
+      "family": "West Bedford",
+      "community": "Bedford",
+      "level": "Elementary - Junior High"
+    },
+    {
+      "id": "westmount-elementary",
+      "name": "Westmount Elementary",
+      "family": "Citadel High",
+      "community": "Halifax",
+      "level": "Elementary"
+    },
+    {
+      "id": "william-king-elementary",
+      "name": "William King Elementary",
+      "family": "J.L. Ilsley",
+      "community": "Herring Cove",
+      "level": "Elementary"
+    },
+    {
+      "id": "woodlawn-high",
+      "name": "Woodlawn High",
+      "family": "Woodlawn",
+      "community": "Dartmouth",
+      "level": "Senior High"
+    }
+  ]
+}

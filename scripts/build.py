@@ -93,7 +93,7 @@ def render_page(page, tool, asset_prefix):
         page = page.replace(placeholder, markup if on_coolcode else "")
     if re.search(r"\{\{[A-Z_]+\}\}", page):
         raise ValueError("Unresolved template placeholder in web/index.html")
-    return add_search_metadata(page, tool)
+    return add_search_metadata(page, tool, category="EducationalApplication")
 
 
 def build(root=ROOT):
@@ -129,6 +129,13 @@ def build(root=ROOT):
             body = render_page(definition.read_text(encoding="utf-8"), preset, "../")
             (directory / "index.html").write_text(body, encoding="utf-8")
         if is_coolcode(tool):
+            canonical = "https://coolcode.ca" + tool["url"]
+            urls = [canonical] + [canonical + entry["slug"] + "/" for entry in common]
+            listing = "".join("<url><loc>" + escape(url) + "</loc></url>" for url in urls)
+            (stage / "sitemap.xml").write_text(
+                '<?xml version="1.0" encoding="UTF-8"?>\n'
+                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + listing + '</urlset>\n',
+                encoding="utf-8")
             finish_navigation(stage)
         (stage / ".nojekyll").touch()
         if output.exists():
